@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "updated": "2026-11-27",
+  "ports": [
+    {
+      "id": "kg",
+      "name": "Kyrgyzstan",
+      "emblem": "🇰🇬",
+      "status": "merged",
+      "editionId": "kg",
+      "scope": "country",
+      "region": "Asia",
+      "countries": [
+        "KG"
+      ],
+      "center": [
+        74.6,
+        41.3
+      ],
+      "languages": [
+        "en"
+      ],
+      "license": "MIT",
+      "repo": null,
+      "author": "enazarkulov",
+      "author_github": "enazarkulov",
+      "url": null,
+      "embed": true,
+      "description": "Kyrgyzstan from the National Statistical Committee and other open data: 7 oblasts, Bishkek and Osh, 40 rayons and 15 cities, 32 towns, the Tian Shan relief, lenses and advisors."
+    }
+  ]
+}

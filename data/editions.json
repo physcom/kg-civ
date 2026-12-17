@@ -1,0 +1,12 @@
+{
+  "contract": 3,
+  "default": "kg",
+  "editions": [
+    {
+      "id": "kg",
+      "name": "Kyrgyzstan",
+      "emblem": "🇰🇬",
+      "map_credit": "Boundaries: Ministry of Emergency Situations via OCHA, CC BY-IGO · © OpenStreetMap contributors"
+    }
+  ]
+}
