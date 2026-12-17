@@ -55,7 +55,7 @@ previews on social sites, put the site's full address in `og:url` in `index.html
 ## Credits
 
 The map engine is [EarthCiv](https://github.com/earthciv/earthciv) (MIT), which grew out of Andrej Karpathy's
-[usaciv](https://karpathy.ai/usaciv/). The Kyrgyzstan edition and its data are by enazarkulov.
+[usaciv](https://karpathy.ai/usaciv/). The Kyrgyzstan edition and its data are by [physcom](https://github.com/physcom).
 
 The code is under the MIT licence (`LICENSE`). The data keeps its sources' terms; `DATA.md` lists them:
 
